@@ -1,11 +1,8 @@
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
-        hashmap = {}
-
+        hm={}
         for i in range(len(nums)):
-            needed = target - nums[i]
-
-            if needed in hashmap:
-                return [hashmap[needed], i]
-
-            hashmap[nums[i]] = i
+            need=target-nums[i]
+            if need in hm:
+                return [hm[need],i]
+            hm[nums[i]]=i
